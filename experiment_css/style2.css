@@ -1,0 +1,40 @@
+.container{
+    border : 1px solid black ; 
+    padding : 20px ; 
+    width : fit-content ;
+    margin : 20px ;
+}
+
+.container h2{
+
+    margin-top : 0 ;
+}
+
+
+.inner1 , .inner2 , .inner3 {
+
+    display : inline-block ; 
+    width : 160px ; 
+    height :190px ; 
+    text-align : center ; 
+    vertical-align : top ; 
+    margin-right : 15px ; 
+    padding-top : 15px ; 
+    box-sizing:  border-box;
+}
+
+.inner1 {
+
+    background-color: chartreuse;
+}
+
+.inner2{
+
+    background-color : crimson ;
+}
+
+.inner3{
+
+    background-color : cornflowerblue ;
+    margin-right : 0 ; 
+}
