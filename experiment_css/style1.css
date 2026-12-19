@@ -1,0 +1,13 @@
+.outer{
+    padding : 10 px ; 
+    border : 2px solid black ; 
+    height : 300 px ;
+    width : 700 px ; 
+    margin : auto ;
+}
+
+.inner{
+    padding : 10 px ; 
+    border : 10 px solid blue ; 
+    
+}
